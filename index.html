@@ -153,6 +153,10 @@
     font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 10px 24px; border-radius: 999px; z-index: 90;
     opacity: 0; pointer-events: none; transition: opacity .3s; }
   .toast.show { opacity: 1; }
+  .dropzone { border: 1px dashed var(--bronze-soft); background: var(--card); padding: 44px 20px; text-align: center;
+    font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--ink-soft); cursor: pointer;
+    margin-top: 10px; transition: border-color .2s, background .2s; line-height: 2; }
+  .dropzone:hover { border-color: var(--bronze); background: #fffefb; }
   @media (max-width: 640px) {
     .wordmark { font-size: 30px; }
     main { padding: 0 16px 30px; }
@@ -173,6 +177,7 @@
     <button class="tab" data-view="wishlist">Wishlist</button>
     <button class="tab" data-view="outfits">Outfits</button>
     <button class="tab" data-view="lookbook">Lookbook</button>
+    <button class="tab" data-view="inbox">Inbox</button>
   </nav>
   <div class="toolbar">
     <button class="btn primary" id="saveBtn">Save<span class="dot" id="saveDot" style="display:none"></span></button>
@@ -185,9 +190,8 @@
 <footer>
   <p class="fm">Twelve perfect pieces beat forty approximate ones.</p>
   <p id="footNote">
-    Edits live in this window until you press <strong>Save</strong>, which writes them back to the database file
-    (first time: pick <strong>data.js</strong> in the Alabaster folder when asked; after that it saves automatically).
-    To add photos: drop them in <strong>Alabaster/inbox</strong> or upload in chat and Claude will identify, tag, and file them.
+    Press <strong>Save</strong> to write edits to the database. Synced devices save to GitHub; the local copy saves to data.js.
+    Add clothing photos in the <strong>Inbox</strong> tab and Claude will identify, tag, and file them.
     Wishlist prices last checked 12 June 2026; ask Claude to refresh them.
     <a href="#" id="ghSetup" style="color:var(--bronze)">Set up phone sync (GitHub)</a>
   </p>
@@ -195,6 +199,7 @@
 <div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
 <div class="overlay" id="overlay2"><div class="modal" id="modal2"></div></div>
 <div class="toast" id="toast"></div>
+<input type="file" id="inboxFile" accept="image/*" multiple style="display:none">
 <script src="data.js"></script>
 <script>
 (function () {
@@ -323,6 +328,91 @@
       return r.ok;
     } catch (e) { return false; }
   }
+  async function ghApi(path, opts) {
+    const cfg = ghCfg();
+    const headers = { Authorization: 'Bearer ' + cfg.token, Accept: 'application/vnd.github+json' };
+    return fetch('https://api.github.com/repos/' + cfg.owner + '/' + cfg.repo + '/' + path, Object.assign({ headers: headers }, opts || {}));
+  }
+  async function renderInbox() {
+    const main = $('main');
+    $('count').textContent = '';
+    if (!ghCfg()) {
+      main.innerHTML = '<div class="grid"><div class="empty">Set up phone sync first (link in the footer); the inbox uploads through GitHub.</div></div>';
+      return;
+    }
+    main.innerHTML = '<div class="empty" style="padding:30px 0">Loading inbox&hellip;</div>';
+    let files = [];
+    try {
+      const r = await ghApi('contents/inbox?ref=' + (ghCfg().branch || 'main'));
+      if (r.ok) files = (await r.json()).filter(f => /\.(jpe?g|png|webp|gif)$/i.test(f.name));
+      else if (r.status !== 404) throw new Error(r.status);
+    } catch (e) {
+      main.innerHTML = '<div class="grid"><div class="empty">Could not reach GitHub. Check your connection or token.</div></div>';
+      return;
+    }
+    $('count').textContent = files.length + ' photo' + (files.length === 1 ? '' : 's') + ' waiting';
+    main.innerHTML =
+      '<div class="dropzone" id="dz">Tap to add photos of clothes<br><span style="font-family:var(--sans);font-style:normal;font-size:9.5px;letter-spacing:.22em;color:var(--ink-faint)">THEY UPLOAD STRAIGHT TO THE INBOX</span></div>' +
+      (files.length ? '<div style="text-align:center;margin:18px 0"><button class="btn primary" id="reqBtn">Ask Claude to organize these</button></div>' : '') +
+      '<div class="grid" style="margin-top:18px">' + files.map(f =>
+        '<article class="card" style="cursor:default"><img class="card-img" loading="lazy" src="' + esc(f.download_url) + '" alt="">' +
+        '<div class="card-body"><div class="card-top"><span style="font-size:9.5px;color:var(--ink-faint);word-break:break-all">' + esc(f.name) + '</span>' +
+        '<button class="btn danger" style="padding:2px 9px" data-del="' + esc(f.name) + '" data-sha="' + f.sha + '">&times;</button></div></div></article>').join('') + '</div>';
+    $('dz').onclick = () => $('inboxFile').click();
+    const rb = $('reqBtn');
+    if (rb) rb.onclick = requestProcessing;
+    main.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+      if (!confirm('Remove ' + b.dataset.del + ' from the inbox?')) return;
+      await ghApi('contents/inbox/' + encodeURIComponent(b.dataset.del), { method: 'DELETE',
+        body: JSON.stringify({ message: 'Remove from inbox', sha: b.dataset.sha, branch: ghCfg().branch || 'main' }) });
+      renderInbox();
+    });
+  }
+  function resizeImage(file) {
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.onload = () => {
+        const max = 1400;
+        let w = img.width, h = img.height;
+        if (Math.max(w, h) > max) { const k = max / Math.max(w, h); w = Math.round(w * k); h = Math.round(h * k); }
+        const c = document.createElement('canvas'); c.width = w; c.height = h;
+        c.getContext('2d').drawImage(img, 0, 0, w, h);
+        res(c.toDataURL('image/jpeg', 0.85).split(',')[1]);
+      };
+      img.onerror = rej;
+      img.src = URL.createObjectURL(file);
+    });
+  }
+  async function uploadInbox(fileList) {
+    const files = Array.prototype.slice.call(fileList);
+    if (!files.length) return;
+    if (!ghCfg()) { toast('Set up phone sync first (footer link)'); return; }
+    let ok = 0;
+    for (let i = 0; i < files.length; i++) {
+      toast('Uploading ' + (i + 1) + ' of ' + files.length);
+      try {
+        const b64 = await resizeImage(files[i]);
+        const name = 'inbox/' + Date.now() + '-' + (i + 1) + '.jpg';
+        const r = await ghApi('contents/' + name, { method: 'PUT',
+          body: JSON.stringify({ message: 'Inbox photo', content: b64, branch: ghCfg().branch || 'main' }) });
+        if (r.ok) ok++;
+      } catch (e) {}
+    }
+    toast(ok + ' of ' + files.length + ' uploaded');
+    renderInbox();
+  }
+  async function requestProcessing() {
+    const note = prompt('Anything Claude should know about these photos? (optional)') || '';
+    const path = 'contents/inbox/_request.txt';
+    let sha;
+    try { const r = await ghApi(path + '?ref=' + (ghCfg().branch || 'main')); if (r.ok) sha = (await r.json()).sha; } catch (e) {}
+    const body = { message: 'Processing requested',
+      content: btoa(unescape(encodeURIComponent('Requested ' + new Date().toISOString() + '\n' + note))),
+      branch: ghCfg().branch || 'main' };
+    if (sha) body.sha = sha;
+    const r = await ghApi(path, { method: 'PUT', body: JSON.stringify(body) });
+    toast(r.ok ? 'Request posted. Tell Claude in chat for fastest turnaround.' : 'Could not post request');
+  }
   async function restoreHandle() {
     try { const h = await idb.get('handle'); if (h) fileHandle = h; } catch (e) {}
   }
@@ -363,6 +453,7 @@
   }
 
   function buildControls() {
+    if (view === 'inbox') { $('controls').innerHTML = ''; return; }
     const list = items();
     let html = '<button class="chip ' + (laneFilter === 'all' ? 'on' : '') + '" data-lane="all">All</button>';
     lanesIn(list).forEach(l => {
@@ -481,6 +572,7 @@
     return list;
   }
   function renderBody() {
+    if (view === 'inbox') { renderInbox(); return; }
     const list = sortedList();
     const main = $('main');
     if (!list.length) {
@@ -729,6 +821,7 @@
   }
 
   function addNew() {
+    if (view === 'inbox') { $('inboxFile').click(); return; }
     if (view === 'closet') {
       const it = { id: uid('c'), name: 'New piece', lane: 'ivy', type: 't-shirt', colors: [], pattern: '', formality: '',
         seasons: [], aesthetic: [], status: 'active', statusNote: '', image: null, wears: 0, dateAdded: today() };
@@ -750,12 +843,13 @@
     document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
     t.classList.add('active'); view = t.dataset.view;
     laneFilter = 'all'; typeFilter = 'all'; query = ''; sortMode = 'default';
-    $('addBtn').textContent = view === 'closet' ? '+ New piece' : view === 'wishlist' ? '+ New slot' : view === 'outfits' ? '+ New outfit' : '+ Add reference';
+    $('addBtn').textContent = view === 'closet' ? '+ New piece' : view === 'wishlist' ? '+ New slot' : view === 'outfits' ? '+ New outfit' : view === 'lookbook' ? '+ Add reference' : '+ Add photos';
     render();
   }));
   $('saveBtn').addEventListener('click', () => save(false));
   $('ghSetup').addEventListener('click', e => { e.preventDefault(); configureGitHub(); });
   $('addBtn').addEventListener('click', addNew);
+  $('inboxFile').addEventListener('change', e => { uploadInbox(e.target.files); e.target.value = ''; });
   $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeModal(); });
   $('overlay2').addEventListener('click', e => { if (e.target === $('overlay2')) $('overlay2').classList.remove('open'); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); $('overlay2').classList.remove('open'); } });
