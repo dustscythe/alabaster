@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-12T19:32:18.405Z",
+  "rev": "2026-06-12T19:56:41.115Z",
   "closet": [
     {
       "id": "c001",
@@ -23,28 +23,7 @@ window.ALABASTER = {
       ],
       "status": "active",
       "statusNote": "Keep. Wear tucked with a belt; hem flares untucked. Fits well in shoulders and arms.",
-      "image": null,
-      "wears": 0,
-      "dateAdded": "2026-06-12"
-    },
-    {
-      "id": "c002",
-      "name": "Dark Monochrome Tees",
-      "lane": "gym",
-      "type": "t-shirt",
-      "colors": [
-        "black",
-        "charcoal"
-      ],
-      "pattern": "solid",
-      "formality": "casual",
-      "seasons": [
-        "all"
-      ],
-      "aesthetic": [],
-      "status": "demoted",
-      "statusNote": "Gym and sleep only. Replaced socially by heavyweight tees once purchased.",
-      "image": null,
+      "image": "photos/c001.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
     },
@@ -66,7 +45,7 @@ window.ALABASTER = {
       ],
       "status": "probation",
       "statusNote": "Keep only if rise and leg pass the fit rules. Otherwise replaced by proper chinos (wishlist slot).",
-      "image": null,
+      "image": "photos/c003.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
     },
@@ -112,7 +91,7 @@ window.ALABASTER = {
       ],
       "status": "probation",
       "statusNote": "6/10. Waist and seat fit fine; cut and length are the problems. Rugged-side only, get hemmed, wear over service boots so the flare reads intentional. With sneakers it reads mid-2000s. Busy wash is forgivable in rugged context only.",
-      "image": null,
+      "image": "photos/c005.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
     },
@@ -133,7 +112,7 @@ window.ALABASTER = {
       "aesthetic": [],
       "status": "retired",
       "statusNote": "Sentimental keep at most. The matchy branded set cautionary example. Not part of either project.",
-      "image": null,
+      "image": "photos/c006.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
     },
@@ -154,6 +133,2196 @@ window.ALABASTER = {
       "status": "gone",
       "statusNote": "Diagnosed: too big everywhere, dropped crotch, shapeless leg, patchy fade reading tired not earned. Not worth tailoring. On this build, baggy pants erase the taper.",
       "image": null,
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c008",
+      "name": "Baggy Light-Wash Wide Jeans",
+      "lane": "retired",
+      "type": "jeans",
+      "colors": [
+        "light wash blue"
+      ],
+      "pattern": "washed",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "probation",
+      "statusNote": "Wide straight leg with curved seam detail, light wash. Baggy cut erases the taper per fit rules; busy seams read trendy, not heritage. Candidate to go unless hemmed/styled deliberately.",
+      "image": "photos/c008.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c009",
+      "name": "Athletic Shorts, Charcoal/Volt",
+      "lane": "gym",
+      "type": "shorts",
+      "colors": [
+        "charcoal",
+        "volt green"
+      ],
+      "pattern": "colorblock",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Gym only.",
+      "image": "photos/c009.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c010",
+      "name": "Reebok Training Shorts",
+      "lane": "gym",
+      "type": "shorts",
+      "colors": [
+        "charcoal"
+      ],
+      "pattern": "heathered",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Gym only. Drawstring, small logo.",
+      "image": "photos/c010.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c011",
+      "name": "Black Tee No. 1",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Plain black crew. Gym and sleep per triage; replaced socially by heavyweight tees.",
+      "image": "photos/c011.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c012",
+      "name": "Teal Swim/Active Shorts",
+      "lane": "gym",
+      "type": "shorts",
+      "colors": [
+        "teal"
+      ],
+      "pattern": "solid",
+      "formality": "athletic",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Lined, drawstring, volt logo. Swim or gym.",
+      "image": "photos/c012.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c013",
+      "name": "Convertible Hiking Pants",
+      "lane": "shared",
+      "type": "trousers",
+      "colors": [
+        "sage",
+        "stone"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Zip-off cargo hikers. Pure utility like the rain shell; belongs to neither lane. Travel and actual hikes only.",
+      "image": "photos/c013.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c014",
+      "name": "White Tee (Isaac Mizrahi)",
+      "lane": "ivy",
+      "type": "t-shirt",
+      "colors": [
+        "white"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "basics"
+      ],
+      "status": "active",
+      "statusNote": "Plain white crew. Under-Shetland layer for weekend trad (formula 5) while heavyweight replacements arrive.",
+      "image": "photos/c014.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c015",
+      "name": "Navy Pique Polo (Gap)",
+      "lane": "ivy",
+      "type": "polo",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "aesthetic": [
+        "ivy-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Faded navy pique. Ivy-adjacent like the black polo; wear tucked. Watch the fade level: max one faded piece per outfit.",
+      "image": "photos/c015.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c016",
+      "name": "Adirondack Graphic Tee",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "grey",
+        "faded lilac"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "Souvenir graphic tee, washed-out print. Sleep/gym tier; graphics conflict with the no-logo brief.",
+      "image": "photos/c016.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c017",
+      "name": "Green Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "green"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin jersey, sea-green. Gym/sleep tier.",
+      "image": "photos/c017.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c018",
+      "name": "Washed Black Tee (Boden)",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "faded black"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Faded black crew, size L. Gym/sleep per triage.",
+      "image": "photos/c018.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c019",
+      "name": "Straight Jeans (Lucky Brand)",
+      "lane": "rugged",
+      "type": "jeans",
+      "colors": [
+        "mid wash blue"
+      ],
+      "pattern": "washed",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "probation",
+      "statusNote": "Mid-wash straight leg with whiskering. Closest current thing to the rugged backbone until the raw/one-wash pair arrives. Check rise against fit rules; wash is busy.",
+      "image": "photos/c019.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c020",
+      "name": "White Tee (Gap)",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "white"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin white crew, wrinkled jersey. Undershirt/gym tier; the Mizrahi white is the better social one.",
+      "image": "photos/c020.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c021",
+      "name": "Washed Navy Tee (Gap)",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "faded navy"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Faded navy crew. Gym/sleep tier.",
+      "image": "photos/c021.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c022",
+      "name": "Green Heather Polo (Polo RL)",
+      "lane": "ivy",
+      "type": "polo",
+      "colors": [
+        "green heather"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "aesthetic": [
+        "ivy-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Polo by Ralph Lauren pique in green heather, small pony. One small logo is the ceiling per the brief; wear tucked. Good warm-weather color.",
+      "image": "photos/c022.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c023",
+      "name": "ASICS Running Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "logo graphic",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Technical mesh. Gym only.",
+      "image": "photos/c023.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c024",
+      "name": "Grey Heather Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "grey heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Dark grey heather crew. Gym/sleep tier.",
+      "image": "photos/c024.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c025",
+      "name": "White V-Neck Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "white"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin V-neck. Undershirt duty. V-necks read dated worn alone; keep it under things.",
+      "image": "photos/c025.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c026",
+      "name": "Snoopy Doghouse Tee (Gap)",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "off-white"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Peanuts graphic. Sleep tier; graphics are off-brief.",
+      "image": "photos/c026.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c027",
+      "name": "Mint Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "mint"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Pale mint crew. Gym/sleep tier.",
+      "image": "photos/c027.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c028",
+      "name": "Snoopy Ski Tee",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "off-white"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Retro ski graphic. Sleep tier.",
+      "image": "photos/c028.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c029",
+      "name": "White Heavy Tee (Uniqlo U)",
+      "lane": "rugged",
+      "type": "t-shirt",
+      "colors": [
+        "white"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "basics",
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Uniqlo boxy heavier-weight crew. Closest current thing to the heavyweight tee slot; wearable socially in both lanes until the 7oz+ replacements arrive.",
+      "image": "photos/c029.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c030",
+      "name": "Washed Black Straight Jeans",
+      "lane": "rugged",
+      "type": "jeans",
+      "colors": [
+        "washed black",
+        "grey"
+      ],
+      "pattern": "washed",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "probation",
+      "statusNote": "Grey-black straight leg. Even fade, straighter cut than the gone pair. Check rise and leg width against fit rules; if it passes, this is the faded-black rotation pair.",
+      "image": "photos/c030.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c031",
+      "name": "Grey Heather Sweatpants",
+      "lane": "gym",
+      "type": "trousers",
+      "colors": [
+        "grey heather"
+      ],
+      "pattern": "heathered",
+      "formality": "athletic",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Cuffed joggers. Gym and lounge only.",
+      "image": "photos/c031.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c032",
+      "name": "Grey-Wash Baggy Jeans",
+      "lane": "retired",
+      "type": "jeans",
+      "colors": [
+        "washed grey"
+      ],
+      "pattern": "washed",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "probation",
+      "statusNote": "Wide grey wash with thigh fading. Wide shapeless leg fights the taper; probation pending a try-on against the fit rules. Likely overlap with the other washed-black pair; keep one at most.",
+      "image": "photos/c032.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c033",
+      "name": "Black Track Pants, White Stripe",
+      "lane": "gym",
+      "type": "trousers",
+      "colors": [
+        "black",
+        "white"
+      ],
+      "pattern": "side stripe",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Classic track pant. Gym and lounge.",
+      "image": "photos/c033.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c034",
+      "name": "Black Cargo Pants",
+      "lane": "retired",
+      "type": "trousers",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "probation",
+      "statusNote": "Elastic-waist drawstring cargos, thin synthetic fabric. Streetwear cut that belongs to neither lane. Probation: utility/travel at most.",
+      "image": "photos/c034.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c035",
+      "name": "Navy Cargo Pants (cotton)",
+      "lane": "rugged",
+      "type": "trousers",
+      "colors": [
+        "dark navy"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "workwear-adjacent"
+      ],
+      "status": "probation",
+      "statusNote": "Cotton ripstop-style cargos with elastic hem. Closer to fatigue pants than mall cargo; could serve as the second rugged trouser if the rise and leg pass. Wear with boots, plain top.",
+      "image": "photos/c035.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c036",
+      "name": "Camo Jeans",
+      "lane": "retired",
+      "type": "jeans",
+      "colors": [
+        "green camo"
+      ],
+      "pattern": "camo",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "streetwear"
+      ],
+      "status": "probation",
+      "statusNote": "All-over digital-floral camo denim, orange tab. Loud print that photographs first-look; fights both lanes. Sentimental keep or goes.",
+      "image": "photos/c036.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c037",
+      "name": "Sage Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "sage"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin sage crew. Gym/sleep tier.",
+      "image": "photos/c037.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c038",
+      "name": "Teal Heather Tech Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "teal heather"
+      ],
+      "pattern": "heathered",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Poly blend. Gym only.",
+      "image": "photos/c038.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c039",
+      "name": "Navy Tee (L.L. Bean)",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Carefree cotton crew. Gym/sleep tier; solid color but lightweight.",
+      "image": "photos/c039.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c040",
+      "name": "Canada Ringer Tee",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "navy",
+        "cream"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "Souvenir ringer. Sleep tier, sentimental keep.",
+      "image": "photos/c040.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c041",
+      "name": "Slate Blue Tee (Boden)",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "slate blue"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Washed slate crew. Gym/sleep tier.",
+      "image": "photos/c041.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c042",
+      "name": "Maroon Race Tech Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "maroon"
+      ],
+      "pattern": "logo graphic",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "A4 performance tee, event print. Gym only.",
+      "image": "photos/c042.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c043",
+      "name": "Charcoal Heather Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "charcoal heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Soft heather crew. Gym/sleep tier.",
+      "image": "photos/c043.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c044",
+      "name": "Slate Heather Tee No. 2",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "slate heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin drapey jersey. Gym/sleep tier.",
+      "image": "photos/c044.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c045",
+      "name": "Light Blue Heather Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "light blue heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin jersey. Gym/sleep tier.",
+      "image": "photos/c045.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c046",
+      "name": "Faded Red Tee",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "faded red"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Sun-faded red crew. Loud color, off-palette for both lanes. Gym/sleep.",
+      "image": "photos/c046.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c047",
+      "name": "Atilis Gym Tank",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "charcoal heather"
+      ],
+      "pattern": "graphic",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Gym tank. Gym only, obviously.",
+      "image": "photos/c047.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c048",
+      "name": "William & Mary Tee, Green",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "forest green",
+        "gold"
+      ],
+      "pattern": "collegiate graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "collegiate"
+      ],
+      "status": "demoted",
+      "statusNote": "Hometown collegiate tee. Sleep/sentimental; collegiate logos read fratty against the brief.",
+      "image": "photos/c048.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c049",
+      "name": "William & Mary Tee, Grey",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "grey heather",
+        "green"
+      ],
+      "pattern": "collegiate graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "collegiate"
+      ],
+      "status": "demoted",
+      "statusNote": "Second W&M tee. Sleep/sentimental tier.",
+      "image": "photos/c049.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c050",
+      "name": "William & Mary Tee, Heather",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "grey heather",
+        "green",
+        "gold"
+      ],
+      "pattern": "collegiate graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "collegiate"
+      ],
+      "status": "demoted",
+      "statusNote": "Third W&M tee. Sleep/sentimental tier.",
+      "image": "photos/c050.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c051",
+      "name": "Great Valley Class of 2025 Tee",
+      "lane": "retired",
+      "type": "t-shirt",
+      "colors": [
+        "black",
+        "blue"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "High school grad tee. Sentimental keep, sleep tier.",
+      "image": "photos/c051.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c052",
+      "name": "Navy Waffle Long Sleeve",
+      "lane": "rugged",
+      "type": "shirt",
+      "colors": [
+        "navy heather"
+      ],
+      "pattern": "waffle",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Waffle-knit long sleeve. Functional stand-in for the cream waffle thermal slot; navy version works layered under flannel.",
+      "image": "photos/c052.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c053",
+      "name": "Forest Long Sleeve (Polo RL)",
+      "lane": "ivy",
+      "type": "shirt",
+      "colors": [
+        "forest green"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "ivy-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "RL long-sleeve tee in forest, small pony. Forest is an approved depth color; fine under a Shetland or with chinos.",
+      "image": "photos/c053.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c054",
+      "name": "Blue-Grey Heather Long Sleeve",
+      "lane": "gym",
+      "type": "shirt",
+      "colors": [
+        "blue-grey heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Soft knit long sleeve. Lounge/sleep tier.",
+      "image": "photos/c054.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c055",
+      "name": "Grey Marl Lounge Long Sleeve",
+      "lane": "gym",
+      "type": "shirt",
+      "colors": [
+        "grey marl"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Drapey marl knit. Lounge/sleep tier.",
+      "image": "photos/c055.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c056",
+      "name": "Teal-Blue Tech Long Sleeve (OR)",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "teal blue"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "spring",
+        "fall"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Outdoor Research base layer. Utility tier: hikes, travel, layering.",
+      "image": "photos/c056.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c057",
+      "name": "Blue Marl Knit Long Sleeve (Gap)",
+      "lane": "gym",
+      "type": "shirt",
+      "colors": [
+        "blue marl"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Soft sweater-knit lounge top. Sleep/lounge tier.",
+      "image": "photos/c057.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c058",
+      "name": "Grey Ribbed Long Sleeve",
+      "lane": "gym",
+      "type": "shirt",
+      "colors": [
+        "grey"
+      ],
+      "pattern": "ribbed",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin ribbed knit. Lounge tier.",
+      "image": "photos/c058.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c059",
+      "name": "REI Convertible Cargo Shorts",
+      "lane": "shared",
+      "type": "shorts",
+      "colors": [
+        "light grey-blue"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Nylon hiking cargo shorts (zip-off bottom half of the convertibles or standalone). Utility only; not a social short.",
+      "image": "photos/c059.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c060",
+      "name": "Charcoal Drapey Long Sleeve",
+      "lane": "gym",
+      "type": "shirt",
+      "colors": [
+        "charcoal heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thin drapey knit. Lounge tier.",
+      "image": "photos/c060.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c061",
+      "name": "Patagonia Capilene Long Sleeve",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "bright blue"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Capilene tech base layer, bright blue. Utility: running, hikes, layering. Color too loud for either lane socially.",
+      "image": "photos/c061.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c062",
+      "name": "Patagonia Capilene, Teal",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "teal"
+      ],
+      "pattern": "heathered",
+      "formality": "utility",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Second Capilene base layer. Utility tier.",
+      "image": "photos/c062.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c063",
+      "name": "32 Heat Base Layer No. 1",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Thermal base layer. Under-layer for St Andrews winters; never worn alone.",
+      "image": "photos/c063.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c064",
+      "name": "32 Heat Base Layer No. 2",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Same thermal, second one.",
+      "image": "photos/c064.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c065",
+      "name": "32 Heat Base Layer No. 3",
+      "lane": "shared",
+      "type": "shirt",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Third thermal.",
+      "image": "photos/c065.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c066",
+      "name": "W&M Tribe UA Sleeveless",
+      "lane": "gym",
+      "type": "t-shirt",
+      "colors": [
+        "white",
+        "green"
+      ],
+      "pattern": "collegiate graphic",
+      "formality": "athletic",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Under Armour sleeveless. Gym only.",
+      "image": "photos/c066.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c067",
+      "name": "Striped Beanie (Stride)",
+      "lane": "gym",
+      "type": "accessory",
+      "colors": [
+        "teal blue",
+        "white"
+      ],
+      "pattern": "striped",
+      "formality": "casual",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Branded event beanie. Running/utility; the wool watch cap slot stays open for the rugged lane.",
+      "image": "photos/c067.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c068",
+      "name": "Navy Ribbed Beanie (crest)",
+      "lane": "rugged",
+      "type": "accessory",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "ribbed",
+      "formality": "casual",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Ribbed cuffed beanie with small embroidered crest. Closest current thing to the watch cap slot; acrylic, so the wool upgrade stays on the wishlist.",
+      "image": "photos/c068.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c069",
+      "name": "Burgundy Beanie (Villistown 78)",
+      "lane": "gym",
+      "type": "accessory",
+      "colors": [
+        "burgundy"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Logo beanie. Casual knock-around; logo keeps it out of the rugged lane proper.",
+      "image": "photos/c069.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c070",
+      "name": "Neon Green Event Beanie",
+      "lane": "retired",
+      "type": "accessory",
+      "colors": [
+        "neon green"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "winter"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "Cub Scout Spookoree staff beanie. Sentimental keep; photographs loudly from orbit.",
+      "image": "photos/c070.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c071",
+      "name": "Maroon Fitted Cap (78)",
+      "lane": "retired",
+      "type": "accessory",
+      "colors": [
+        "maroon"
+      ],
+      "pattern": "logo",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Flexfit-style logo cap. Knock-around only; ballcaps belong to neither lane.",
+      "image": "photos/c071.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c072",
+      "name": "Charcoal NY Monogram Cap",
+      "lane": "retired",
+      "type": "accessory",
+      "colors": [
+        "charcoal heather"
+      ],
+      "pattern": "logo",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Tonal NY cap. Most muted of the caps; still neither lane.",
+      "image": "photos/c072.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c073",
+      "name": "Burgundy Hoodie (Villistown 78)",
+      "lane": "gym",
+      "type": "outerwear",
+      "colors": [
+        "burgundy"
+      ],
+      "pattern": "logo graphic",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Heavy fleece hoodie, chest print. Lounge, gym, errands. The heavy crewneck sweatshirt slot on the wishlist is its upgrade.",
+      "image": "photos/c073.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c074",
+      "name": "North Face 3-in-1 Shell, Grey",
+      "lane": "shared",
+      "type": "outerwear",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Hooded Triclimate-style shell with zip-in fleece. This is the serious-weather utility piece; likely the Nordstrom shell can retire or this replaces it. Belongs to neither lane.",
+      "image": "photos/c074.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c075",
+      "name": "Dark Olive-Black Zip Hoodie (Old Navy)",
+      "lane": "gym",
+      "type": "outerwear",
+      "colors": [
+        "dark olive heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Speckled zip hoodie. Lounge/errands layer.",
+      "image": "photos/c075.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c076",
+      "name": "Maroon Zip Hoodie (Old Navy)",
+      "lane": "gym",
+      "type": "outerwear",
+      "colors": [
+        "maroon heather"
+      ],
+      "pattern": "heathered",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Second Old Navy zip hoodie. Lounge tier.",
+      "image": "photos/c076.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c077",
+      "name": "Peter Millar Golf Jacket",
+      "lane": "retired",
+      "type": "outerwear",
+      "colors": [
+        "light blue",
+        "navy"
+      ],
+      "pattern": "colorblock",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "fall"
+      ],
+      "aesthetic": [
+        "golf"
+      ],
+      "status": "probation",
+      "statusNote": "Full-zip tech wind jacket. Golf aesthetic fits neither lane; fine for actual golf or family events. Probation.",
+      "image": "photos/c077.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c078",
+      "name": "Peter Millar Quarter-Zip, Navy",
+      "lane": "ivy",
+      "type": "knitwear",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "ivy-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Performance quarter-zip. Not trad canon but navy, quiet, and recruiting-safe over an OCBD until the merino crew arrives. Synthetic sheen is the tell; replace eventually.",
+      "image": "photos/c078.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c079",
+      "name": "Peter Millar Polo, Sea Green",
+      "lane": "retired",
+      "type": "polo",
+      "colors": [
+        "sea green"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "golf"
+      ],
+      "status": "probation",
+      "statusNote": "Tech-fabric golf polo. Synthetic sheen reads golf, not Ivy; cotton pique only for the Ivy lane. Golf rounds and family events.",
+      "image": "photos/c079.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c080",
+      "name": "Black Tech Quarter-Zip",
+      "lane": "gym",
+      "type": "knitwear",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "athletic",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Fleece-backed running quarter-zip. Gym, runs, cold utility.",
+      "image": "photos/c080.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c081",
+      "name": "Olive Long Sleeve Tee",
+      "lane": "rugged",
+      "type": "shirt",
+      "colors": [
+        "olive"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Garment-washed olive long sleeve with V-stitch. Right palette for rugged; fine under flannel now, heavyweight upgrade later.",
+      "image": "photos/c081.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c082",
+      "name": "Switzerland Souvenir Hoodie",
+      "lane": "retired",
+      "type": "outerwear",
+      "colors": [
+        "cornflower blue"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "Luzern souvenir hoodie. Sentimental, lounge only.",
+      "image": "photos/c082.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c083",
+      "name": "Acid-Wash Hoodie",
+      "lane": "retired",
+      "type": "outerwear",
+      "colors": [
+        "washed charcoal"
+      ],
+      "pattern": "acid wash",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "streetwear"
+      ],
+      "status": "probation",
+      "statusNote": "Mineral-wash hoodie with back pocket detail. Streetwear piece; fits neither lane. Lounge or goes.",
+      "image": "photos/c083.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c084",
+      "name": "Hofbrauhaus Hoodie",
+      "lane": "retired",
+      "type": "outerwear",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "graphic",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "souvenir"
+      ],
+      "status": "demoted",
+      "statusNote": "Munich souvenir hoodie. Sentimental, lounge only.",
+      "image": "photos/c084.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c085",
+      "name": "Striped Linen Camp Shirt (Gap)",
+      "lane": "ivy",
+      "type": "shirt",
+      "colors": [
+        "cream",
+        "sand"
+      ],
+      "pattern": "striped",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "summer"
+      ],
+      "status": "active",
+      "statusNote": "Linen-blend short sleeve in muted sand stripe. Quiet palette, works for Williamsburg summers with chinos. Camp collar leans relaxed, fine.",
+      "image": "photos/c085.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c086",
+      "name": "Tonal Floral Linen Shirt (Gap)",
+      "lane": "retired",
+      "type": "shirt",
+      "colors": [
+        "sand",
+        "cream"
+      ],
+      "pattern": "floral",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "resort"
+      ],
+      "status": "probation",
+      "statusNote": "Tonal hibiscus print linen. Muted but still a print shirt; vacation wear at most.",
+      "image": "photos/c086.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c087",
+      "name": "Blue Linen Shirt",
+      "lane": "ivy",
+      "type": "shirt",
+      "colors": [
+        "chambray blue"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "summer"
+      ],
+      "status": "active",
+      "statusNote": "Washed-blue linen button-up. The best summer shirt currently owned; works untucked with chinos in Virginia heat.",
+      "image": "photos/c087.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c088",
+      "name": "Olive Floral Camp Shirt (Gap)",
+      "lane": "retired",
+      "type": "shirt",
+      "colors": [
+        "olive",
+        "cream"
+      ],
+      "pattern": "floral",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "resort"
+      ],
+      "status": "probation",
+      "statusNote": "Big floral print. Photographs loud; vacation wear at most.",
+      "image": "photos/c088.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c089",
+      "name": "Brown Leather Belt",
+      "lane": "rugged",
+      "type": "accessory",
+      "colors": [
+        "brown"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Simple brown belt, center-bar nickel buckle. Thinner than the harness-leather wishlist slot but serviceable; will patina.",
+      "image": "photos/c089.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c090",
+      "name": "Black Dress Belt (CK)",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Slim black dress belt, silver buckle. Note: the Ivy lane is built around brown leather; black belt pairs with black shoes only, which are not in the plan. Keep for suits/funerals.",
+      "image": "photos/c090.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c091",
+      "name": "Reversible Dress Belt",
+      "lane": "retired",
+      "type": "accessory",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "pattern": "solid",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Reversible black/grey, gunmetal buckle. Redundant with the CK dress belt; donate candidate.",
+      "image": "photos/c091.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c092",
+      "name": "Black Casual Belt (H&M)",
+      "lane": "retired",
+      "type": "accessory",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [],
+      "status": "demoted",
+      "statusNote": "Thick black belt, roller buckle. Brown is the plan in both lanes; keep only if black pants survive triage.",
+      "image": "photos/c092.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c093",
+      "name": "Blue Circle-Print Silk Tie",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "light blue"
+      ],
+      "pattern": "foulard",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Bright blue foulard silk. Brighter than the palette wants; second-string behind the repp stripe.",
+      "image": "photos/c093.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c094",
+      "name": "Navy Dot-Circle Silk Tie",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "navy",
+        "light blue"
+      ],
+      "pattern": "foulard",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad"
+      ],
+      "status": "active",
+      "statusNote": "Navy ground foulard. Quieter than the bright blue; solid recruiting tie until the knits arrive.",
+      "image": "photos/c094.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c095",
+      "name": "Repp Stripe Tie (Paul Stuart)",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "navy",
+        "cream"
+      ],
+      "pattern": "repp stripe",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad"
+      ],
+      "status": "active",
+      "statusNote": "Navy repp stripe, Paul Stuart. This is trad canon and quietly checks the repp stripe box on the wishlist. Best tie currently owned.",
+      "image": "photos/c095.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c096",
+      "name": "Charcoal Pleated Wool Trousers",
+      "lane": "ivy",
+      "type": "trousers",
+      "colors": [
+        "charcoal"
+      ],
+      "pattern": "solid",
+      "formality": "formal-leaning",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "trad"
+      ],
+      "status": "probation",
+      "statusNote": "Double-pleat cuffed wool trousers, higher rise. Genuinely close to the grey wool trouser slot and period-correct besides. Needs a fit check: if waist and length work (or tailor cheaply), this fills slot No. 7 in charcoal.",
+      "image": "photos/c096.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c097",
+      "name": "Lavender-Blue Dress Shirt",
+      "lane": "ivy",
+      "type": "shirt",
+      "colors": [
+        "pale blue-lavender"
+      ],
+      "pattern": "micro-texture",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Spread-collar dress shirt, fine weave. More business than Ivy (no collar roll); fine under the blazer for recruiting until the OCBDs arrive.",
+      "image": "photos/c097.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c098",
+      "name": "Blue Stripe Button-Down",
+      "lane": "ivy",
+      "type": "shirt",
+      "colors": [
+        "blue",
+        "white"
+      ],
+      "pattern": "striped",
+      "formality": "smart casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Striped cotton button-down with chest pocket. Closest current thing to the university stripe OCBD; check collar roll and cut against the brief.",
+      "image": "photos/c098.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c099",
+      "name": "Navy Suit Jacket",
+      "lane": "ivy",
+      "type": "tailoring",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Dark navy jacket, tonal buttons, flap pockets. Reads suit jacket rather than blazer; keep for formals. Check shoulder fit: padded shoulders look like armor on this frame.",
+      "image": "photos/c099.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c100",
+      "name": "Navy Blazer, Metal Buttons",
+      "lane": "ivy",
+      "type": "tailoring",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "formal",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad"
+      ],
+      "status": "probation",
+      "statusNote": "Classic metal-button navy blazer. This is the wishlist slot No. 11 shape, but fit is everything: if the shoulders are structured/padded or oversized, it stays ceremonial only. Try-on verdict needed; sack-cut soft-shoulder replacement remains the plan if this fails.",
+      "image": "photos/c100.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c101",
+      "name": "Navy Flat-Front Chinos",
+      "lane": "ivy",
+      "type": "chinos",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Navy cotton chinos with center crease, straight leg, decent rise. Candidate for the navy half of wishlist slot chinos; verify rise and break.",
+      "image": "photos/c101.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c102",
+      "name": "Stone Chinos",
+      "lane": "ivy",
+      "type": "chinos",
+      "colors": [
+        "stone"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "probation",
+      "statusNote": "Washed stone cotton, fuller leg. Lighter than British khaki; fine for summer if the rise passes.",
+      "image": "photos/c102.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c103",
+      "name": "Cream Chinos",
+      "lane": "ivy",
+      "type": "chinos",
+      "colors": [
+        "cream"
+      ],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "probation",
+      "statusNote": "Off-white cotton trousers. Cream trousers are a strong Ivy summer move if they fit; same fit rules apply.",
+      "image": "photos/c103.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c104",
+      "name": "Convertible Hiking Pants, Olive-Grey",
+      "lane": "shared",
+      "type": "trousers",
+      "colors": [
+        "olive-grey"
+      ],
+      "pattern": "solid",
+      "formality": "utility",
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "aesthetic": [
+        "utility"
+      ],
+      "status": "active",
+      "statusNote": "Second pair of zip-off hikers (Scout-issue style). Pure utility.",
+      "image": "photos/c104.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c105",
+      "name": "Reebok Tie-Dye Shorts",
+      "lane": "gym",
+      "type": "shorts",
+      "colors": [
+        "navy",
+        "slate"
+      ],
+      "pattern": "tie-dye",
+      "formality": "athletic",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [],
+      "status": "active",
+      "statusNote": "Printed training shorts. Gym only.",
+      "image": "photos/c105.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c106",
+      "name": "Cream Linen-Cotton Joggers",
+      "lane": "retired",
+      "type": "trousers",
+      "colors": [
+        "cream"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "resort"
+      ],
+      "status": "probation",
+      "statusNote": "Elastic-cuff drawstring beach pants. Vacation wear; fits neither lane.",
+      "image": "photos/c106.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c107",
+      "name": "Navy Heavy Tee (Uniqlo U)",
+      "lane": "rugged",
+      "type": "t-shirt",
+      "colors": [
+        "navy"
+      ],
+      "pattern": "solid",
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "aesthetic": [
+        "basics",
+        "heritage-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Boxy heavier-weight navy crew, pair to the white one. Socially wearable in both lanes.",
+      "image": "photos/c107.jpg",
+      "wears": 0,
+      "dateAdded": "2026-06-12"
+    },
+    {
+      "id": "c108",
+      "name": "Indigo Slub Polo",
+      "lane": "ivy",
+      "type": "polo",
+      "colors": [
+        "washed indigo"
+      ],
+      "pattern": "heathered",
+      "formality": "smart casual",
+      "seasons": [
+        "summer"
+      ],
+      "aesthetic": [
+        "ivy-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Washed indigo jersey polo. Faded texture works for casual summer; tuck it, max one faded piece per outfit.",
+      "image": "photos/c108.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
     }
@@ -353,7 +2522,7 @@ window.ALABASTER = {
         "winter",
         "spring"
       ],
-      "notes": "The single most recruiting-leveraged purchase. Flat front or single pleat, mid-high rise, room in the thigh, single break.",
+      "notes": "The single most recruiting-leveraged purchase. Flat front or single pleat, mid-high rise, room in the thigh, single break. UPDATE: charcoal pleated wool trousers surfaced in inventory (c097 area); fit-check those before buying.",
       "status": "wishlist",
       "tiers": [
         {
@@ -576,7 +2745,7 @@ window.ALABASTER = {
       "seasons": [
         "all"
       ],
-      "notes": "For formals and societies. Repp stripe is trad canon. No pocket squares or signet rings; that is accessory creep at 19.",
+      "notes": "For formals and societies. Repp stripe is trad canon. No pocket squares or signet rings; that is accessory creep at 19. UPDATE: a proper navy repp stripe (Paul Stuart) turned up in the closet inventory, so this slot is now knits only.",
       "status": "wishlist",
       "tiers": [
         {
