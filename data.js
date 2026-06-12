@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-12T18:47:19.745Z",
+  "rev": "2026-06-12T19:32:18.405Z",
   "closet": [
     {
       "id": "c001",
