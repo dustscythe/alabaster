@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-13T01:05:20.931Z",
+  "rev": "2026-06-13T01:10:49.079Z",
   "closet": [
     {
       "id": "c001",
@@ -25,7 +25,8 @@ window.ALABASTER = {
       "statusNote": "Keep. Wear tucked with a belt; hem flares untucked. Fits well in shoulders and arms.",
       "image": "photos/c001.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The polo shirt is Lacoste tennis kit from 1933, adopted by Ivy as the warm-weather collar. Tucked with a belt it keeps that lineage; untucked it is just a shirt."
     },
     {
       "id": "c003",
@@ -391,7 +392,8 @@ window.ALABASTER = {
       "statusNote": "Mid-wash straight leg with whiskering. Closest current thing to the rugged backbone until the raw/one-wash pair arrives. Check rise against fit rules; wash is busy.",
       "image": "photos/c019.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Straight-leg mid-wash denim is the domesticated descendant of the miner trouser; the closer it gets to the 1947 501 silhouette, the more honest it reads."
     },
     {
       "id": "c020",
@@ -597,7 +599,8 @@ window.ALABASTER = {
       "statusNote": "Uniqlo boxy heavier-weight crew. Closest current thing to the heavyweight tee slot; wearable socially in both lanes until the 7oz+ replacements arrive.",
       "image": "photos/c029.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The plain heavyweight white tee is the most loaded basic in American clothing: Navy issue, then Brando. Boxy and heavy is the original spec."
     },
     {
       "id": "c030",
@@ -707,7 +710,7 @@ window.ALABASTER = {
     {
       "id": "c035",
       "name": "Navy Cargo Pants (cotton)",
-      "lane": "gym",
+      "lane": "rugged",
       "type": "trousers",
       "colors": [
         "dark navy"
@@ -1087,7 +1090,8 @@ window.ALABASTER = {
       "statusNote": "Waffle-knit long sleeve. Functional stand-in for the cream waffle thermal slot; navy version works layered under flannel.",
       "image": "photos/c052.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The waffle thermal is workwear underlayer canon, half a union suit. Visible at the collar under a flannel is the intended use."
     },
     {
       "id": "c053",
@@ -1435,7 +1439,8 @@ window.ALABASTER = {
       "statusNote": "Ribbed cuffed beanie with small embroidered crest. Closest current thing to the watch cap slot; acrylic, so the wool upgrade stays on the wishlist.",
       "image": "photos/c068.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Ribbed and cuffed is the watch cap shape, naval deck issue. Acrylic now, wool later; the silhouette already says the right thing."
     },
     {
       "id": "c069",
@@ -1521,7 +1526,7 @@ window.ALABASTER = {
     },
     {
       "id": "c073",
-      "name": "Burgundy Hoodie (Willistown 78)",
+      "name": "Burgundy Hoodie (Villistown 78)",
       "lane": "gym",
       "type": "outerwear",
       "colors": [
@@ -1563,7 +1568,8 @@ window.ALABASTER = {
       "statusNote": "Hooded Triclimate-style shell with zip-in fleece. This is the serious-weather utility piece; likely the Nordstrom shell can retire or this replaces it. Belongs to neither lane.",
       "image": "photos/c074.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The technical shell is the one modern garment both lanes tolerate: pure utility has always been exempt from the costume rules."
     },
     {
       "id": "c075",
@@ -1720,7 +1726,8 @@ window.ALABASTER = {
       "statusNote": "Garment-washed olive long sleeve with V-stitch. Right palette for rugged; fine under flannel now, heavyweight upgrade later.",
       "image": "photos/c081.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Olive drab long sleeves are military surplus vocabulary; olive is the rugged lane neutral because the Army bought it by the megaton."
     },
     {
       "id": "c082",
@@ -1857,7 +1864,8 @@ window.ALABASTER = {
       "statusNote": "Washed-blue linen button-up. The best summer shirt currently owned; works untucked with chinos in Virginia heat.",
       "image": "photos/c087.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Linen in summer is planter-class practicality that became taste; wrinkles are the patina, not the flaw."
     },
     {
       "id": "c088",
@@ -1902,7 +1910,8 @@ window.ALABASTER = {
       "statusNote": "Simple brown belt, center-bar nickel buckle. Thinner than the harness-leather wishlist slot but serviceable; will patina.",
       "image": "photos/c089.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Plain brown leather, center-bar buckle: harness-shop hardware. It will outlast every other item in this closet."
     },
     {
       "id": "c090",
@@ -2031,7 +2040,8 @@ window.ALABASTER = {
       "statusNote": "Navy repp stripe, Paul Stuart. This is trad canon and quietly checks the repp stripe box on the wishlist. Best tie currently owned.",
       "image": "photos/c095.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "A real repp stripe from Paul Stuart: the regimental tie tradition, anglicized stripe and all. In trad terms this is canon, not accessory."
     },
     {
       "id": "c096",
@@ -2055,7 +2065,8 @@ window.ALABASTER = {
       "statusNote": "Double-pleat cuffed wool trousers, higher rise. Genuinely close to the grey wool trouser slot and period-correct besides. Needs a fit check: if waist and length work (or tailor cheaply), this fills slot No. 7 in charcoal.",
       "image": "photos/c096.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Double pleats, cuffs, higher rise: this is the 1930s-40s drape cut, the same silhouette the rugged lane reveres in denim. Period-correct in wool."
     },
     {
       "id": "c097",
@@ -2100,7 +2111,8 @@ window.ALABASTER = {
       "statusNote": "Striped cotton button-down with chest pocket. Closest current thing to the university stripe OCBD; check collar roll and cut against the brief.",
       "image": "photos/c098.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The striped button-down is the OCBD idea in dress-shirt form; the collar roll, if it has one, is the tell."
     },
     {
       "id": "c099",
@@ -2144,7 +2156,8 @@ window.ALABASTER = {
       "statusNote": "Classic metal-button navy blazer. This is the wishlist slot No. 11 shape, but fit is everything: if the shoulders are structured/padded or oversized, it stays ceremonial only. Try-on verdict needed; sack-cut soft-shoulder replacement remains the plan if this fails.",
       "image": "photos/c100.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "The metal-button navy blazer descends from British rowing club and naval uniform; it is the single most institutional garment in menswear. Fit decides whether it reads heritage or rental."
     },
     {
       "id": "c101",
@@ -2302,7 +2315,8 @@ window.ALABASTER = {
       "statusNote": "Boxy heavier-weight navy crew, pair to the white one. Socially wearable in both lanes.",
       "image": "photos/c107.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Same lineage as the white, in navy: closer to the original Navy undershirt it descends from."
     },
     {
       "id": "c108",
@@ -2324,7 +2338,8 @@ window.ALABASTER = {
       "statusNote": "Washed indigo jersey polo. Faded texture works for casual summer; tuck it, max one faded piece per outfit.",
       "image": "photos/c108.jpg",
       "wears": 0,
-      "dateAdded": "2026-06-12"
+      "dateAdded": "2026-06-12",
+      "culture": "Indigo-dyed knits borrow denim ideology, the dye that fades where you live. A polo in indigo is a quiet crossover piece."
     }
   ],
   "wishlist": [
@@ -2345,7 +2360,7 @@ window.ALABASTER = {
       "seasons": [
         "all"
       ],
-      "notes": "The backbone, item 1 of the unified buy order. Full or classic cut, unlined soft collar with roll. Buy by neck and shoulder; taper the body for ~$20 if it billows.",
+      "notes": "KEYSTONE. The white OCBD turns the existing blazer, repp tie, and charcoal trousers into a complete recruiting fit. The backbone, item 1 of the unified buy order. Full or classic cut, unlined soft collar with roll. Buy by neck and shoulder; taper the body for ~$20 if it billows.",
       "status": "wishlist",
       "tiers": [
         {
@@ -2369,7 +2384,10 @@ window.ALABASTER = {
           "url": "https://jpress.com/products/new-white-oxford-button-down-classic-fit",
           "note": "est., the reference standard"
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "keystone": true,
+      "culture": "Brooks Brothers took the button-down collar from English polo players in 1896; by the 1950s the OCBD was the uniform of the American university and the CIA alike. An unlined collar that rolls says you know the original, not the mall copy."
     },
     {
       "id": "w102",
@@ -2388,7 +2406,7 @@ window.ALABASTER = {
       "seasons": [
         "all"
       ],
-      "notes": "Item 2 of the buy order. Same rules as the white. University stripe is the third shirt later.",
+      "notes": "KEYSTONE. The blue OCBD plus existing chinos is the everyday class uniform. Item 2 of the buy order. Same rules as the white. University stripe is the third shirt later.",
       "status": "wishlist",
       "tiers": [
         {
@@ -2412,7 +2430,10 @@ window.ALABASTER = {
           "url": "https://jpressonline.com/products/new-blue-oxford-button-down-classic-fit",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "keystone": true,
+      "culture": "Same lineage as the white; blue oxford was what you wore when white felt like trying. The most democratic shirt in the American canon."
     },
     {
       "id": "w103",
@@ -2433,7 +2454,7 @@ window.ALABASTER = {
         "winter",
         "spring"
       ],
-      "notes": "Item 4 of the buy order. Shaggy Dog type, chunky texture suits the frame. Size to sit on the frame, never slim. Cream or grey is the second one.",
+      "notes": "KEYSTONE. One navy Shetland converts five owned bottoms into winter outfits and carries the whole St Andrews cold season. Item 4 of the buy order. Shaggy Dog type, chunky texture suits the frame. Size to sit on the frame, never slim. Cream or grey is the second one.",
       "status": "wishlist",
       "tiers": [
         {
@@ -2457,7 +2478,10 @@ window.ALABASTER = {
           "url": "https://jpress.com/collections/shaggy-dog",
           "note": "Drake's brushed Shetland $345 is the alternative (live price)"
         }
-      ]
+      ],
+      "image": "photos/outline-knitwear.svg",
+      "keystone": true,
+      "culture": "Shetland crofters knitted these from undyed island wool; Ivy shops imported them in the 50s and undergraduates wore them to death. The shagginess is the point: money that does not need to look new."
     },
     {
       "id": "w104",
@@ -2477,7 +2501,7 @@ window.ALABASTER = {
       "seasons": [
         "all"
       ],
-      "notes": "Item 6 of the buy order, the Ivy anchor. Burgundy/color-8 or dark brown. Longwings or plain-toe bluchers come later.",
+      "notes": "KEYSTONE. Highest-leverage buy in the closet: no shoes exist in the Ivy lane at all, so loafers unblock the uniform, recruiting, summer trad, and every formal formula at once. Buy before anything else. Item 6 of the buy order, the Ivy anchor. Burgundy/color-8 or dark brown. Longwings or plain-toe bluchers come later.",
       "status": "wishlist",
       "tiers": [
         {
@@ -2501,7 +2525,10 @@ window.ALABASTER = {
           "url": "https://www.aldenshop.com/products/684-full-strap-slip-on-penny-loafer-color-8-shell-cordovan",
           "note": "calf versions less; the buy-once answer"
         }
-      ]
+      ],
+      "image": "photos/outline-shoes.svg",
+      "keystone": true,
+      "culture": "Bass introduced the Weejun in 1936 from a Norwegian fishing shoe; within a decade it was the unofficial shoe of every American campus. Pennies in the slot optional, knowing the history not."
     },
     {
       "id": "w105",
@@ -2546,7 +2573,9 @@ window.ALABASTER = {
           "url": "https://us.drakes.com",
           "note": "est., aspirational tier"
         }
-      ]
+      ],
+      "image": "photos/outline-trousers.svg",
+      "culture": "Grey flannel trousers were the default leg of the mid-century professional class, The Man in the Gray Flannel Suit made them a synonym for seriousness. Worn soft and full, they read old-school rather than corporate."
     },
     {
       "id": "w106",
@@ -2593,7 +2622,8 @@ window.ALABASTER = {
           "url": "https://us.drakes.com/collections/knitwear",
           "note": ""
         }
-      ]
+      ],
+      "image": "photos/outline-knitwear.svg"
     },
     {
       "id": "w107",
@@ -2637,7 +2667,8 @@ window.ALABASTER = {
           "url": "https://jpress.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-chinos.svg"
     },
     {
       "id": "w108",
@@ -2682,7 +2713,8 @@ window.ALABASTER = {
           "url": "https://us.drakes.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-trousers.svg"
     },
     {
       "id": "w109",
@@ -2725,7 +2757,8 @@ window.ALABASTER = {
           "url": "https://jpress.com",
           "note": "est., the canon item"
         }
-      ]
+      ],
+      "image": "photos/outline-tailoring.svg"
     },
     {
       "id": "w110",
@@ -2769,7 +2802,9 @@ window.ALABASTER = {
           "url": "https://us.drakes.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "Repp stripes are lifted from British regimental and club ties; American makers reversed the stripe direction, half tribute, half theft. Wearing one signals membership in that whole Anglo-American conversation."
     },
     {
       "id": "w111",
@@ -2816,7 +2851,9 @@ window.ALABASTER = {
           "url": "https://us.drakes.com",
           "note": "est., the purity option"
         }
-      ]
+      ],
+      "image": "photos/outline-outerwear.svg",
+      "culture": "The waxed Barbour is what the British countryside actually wears to walk dogs in the rain; at St Andrews it is native dress, not costume."
     },
     {
       "id": "w201",
@@ -2860,7 +2897,9 @@ window.ALABASTER = {
           "url": "https://standardandstrange.com/products/105-standard-fit-denim-one-wash",
           "note": "Orslow 105 has the Woolf wear-test endorsement"
         }
-      ]
+      ],
+      "image": "photos/outline-jeans.svg",
+      "culture": "Raw denim worn to your own fade is the founding myth of American workwear: the trousers of miners and cowhands, retired into leisure by the 1950s teenager. The fade record is a diary."
     },
     {
       "id": "w202",
@@ -2879,7 +2918,7 @@ window.ALABASTER = {
       "seasons": [
         "all"
       ],
-      "notes": "The anchor purchase; the aesthetic stands on the boots. They retroactively justify the bootcut jeans. Brown leather.",
+      "notes": "KEYSTONE. The rugged lane has zero footwear; boots unblock every rugged outfit and retroactively justify the bootcut jeans. Second purchase overall. The anchor purchase; the aesthetic stands on the boots. They retroactively justify the bootcut jeans. Brown leather.",
       "status": "wishlist",
       "tiers": [
         {
@@ -2903,7 +2942,10 @@ window.ALABASTER = {
           "url": "https://www.trumanboot.com",
           "note": "Truman prices checked live"
         }
-      ]
+      ],
+      "image": "photos/outline-boots.svg",
+      "keystone": true,
+      "culture": "Service boots descend from WWI-era military lasts and pre-war work catalogs; Red Wing shod loggers and farmers before anyone called it heritage. The aesthetic stands on them because the originals were load-bearing."
     },
     {
       "id": "w203",
@@ -2948,7 +2990,9 @@ window.ALABASTER = {
           "url": "https://www.misterfreedom.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "culture": "The henley is the underwear of the industrial age worn as outerwear, rowing crews on the Thames gave it the name. It flatters the build because it was cut for men who worked."
     },
     {
       "id": "w204",
@@ -2993,7 +3037,9 @@ window.ALABASTER = {
           "url": "https://standardandstrange.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-t-shirt.svg",
+      "culture": "The white tee left the Navy with returning sailors and became defiance on Brando and Dean. A heavyweight loopwheel version is the difference between underwear and a garment."
     },
     {
       "id": "w205",
@@ -3015,7 +3061,7 @@ window.ALABASTER = {
         "fall",
         "winter"
       ],
-      "notes": "Muted plaids and buffalo check. Fitted in shoulders, roomy in body. Open over a heavy tee or buttoned alone. Max 2-3 statement-rugged pieces per outfit; no lumberjack cosplay.",
+      "notes": "KEYSTONE. A flannel plus the owned waffle, jeans, and beanie completes the cold rugged formula. Muted plaids and buffalo check. Fitted in shoulders, roomy in body. Open over a heavy tee or buttoned alone. Max 2-3 statement-rugged pieces per outfit; no lumberjack cosplay.",
       "status": "wishlist",
       "tiers": [
         {
@@ -3039,7 +3085,10 @@ window.ALABASTER = {
           "url": "https://freenotecloth.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "keystone": true,
+      "culture": "Buffalo plaid flannel is Pacific Northwest logging camp issue, filtered through every American decade since. Muted plaid keeps it tool, not lumberjack costume."
     },
     {
       "id": "w206",
@@ -3085,7 +3134,9 @@ window.ALABASTER = {
           "url": "https://freenotecloth.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-outerwear.svg",
+      "culture": "The chore coat is French and American field labor uniform, cut roomy for swinging arms, pockets for tools. It makes everything under it look deliberate because it was designed to disappear."
     },
     {
       "id": "w207",
@@ -3129,7 +3180,9 @@ window.ALABASTER = {
           "url": "https://www.misterfreedom.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "culture": "Waffle thermals are the union suit, split in half: turn-of-the-century insulation for men who worked outdoors in winter."
     },
     {
       "id": "w208",
@@ -3173,7 +3226,9 @@ window.ALABASTER = {
           "url": "https://www.misterfreedom.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "culture": "Chambray work shirts were Navy issue and farm standard, the literal blue collar. Lighter than the jeans is period-correct because shirts faded faster than trousers."
     },
     {
       "id": "w209",
@@ -3216,7 +3271,9 @@ window.ALABASTER = {
           "url": "https://www.misterfreedom.com",
           "note": "est."
         }
-      ]
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "A thick belt with plain hardware is harness-shop leatherwork; it outlives its owner and looks better at year ten."
     },
     {
       "id": "w210",
@@ -3262,7 +3319,9 @@ window.ALABASTER = {
           "url": "https://www.ebay.com/sch/i.html?_nkw=heimat+watch+cap",
           "note": "est., Heimat via eBay and stockists"
         }
-      ]
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "The watch cap is naval issue, knitted wool for deck watches. McQueen wore his; that is the whole endorsement."
     },
     {
       "id": "w211",
@@ -3307,7 +3366,9 @@ window.ALABASTER = {
           "url": "https://www.ralphlauren.com/brands-rrl-cg",
           "note": "est., eBay RRL for value"
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "culture": "Snap-front western shirts come off the postwar rodeo circuit, snaps so a snagged shirt tears free of the steer. The 1930s-40s versions are the grail because they predate the costume era."
     },
     {
       "id": "w212",
@@ -3354,7 +3415,9 @@ window.ALABASTER = {
           "url": "https://rowingblazers.com",
           "note": "est., watch for logo creep"
         }
-      ]
+      ],
+      "image": "photos/outline-shirt.svg",
+      "culture": "The rugby is built to be grabbed and to survive it: collegiate violence rendered in heavy cotton. It bridges Ivy and rugged because both claim it honestly."
     }
   ],
   "outfits": [
@@ -3362,57 +3425,195 @@ window.ALABASTER = {
       "id": "o001",
       "name": "The Uniform",
       "lane": "ivy",
-      "pieces": [],
+      "pieces": [
+        "c096"
+      ],
       "formula": "Blue OCBD + navy Shetland + grey wool trousers + loafers",
-      "notes": "The default. Class, dinners, most days."
+      "notes": "The default. Class, dinners, most days.",
+      "missing": [
+        "blue OCBD",
+        "navy Shetland",
+        "penny loafers"
+      ]
     },
     {
       "id": "o002",
       "name": "Warm Weather Trad",
       "lane": "ivy",
-      "pieces": [],
+      "pieces": [
+        "c003",
+        "c089"
+      ],
       "formula": "Knit polo alone, tucked + chinos + loafers",
-      "notes": "Summer and St Andrews' three warm days."
+      "notes": "Summer and St Andrews' three warm days.",
+      "missing": [
+        "knit polo",
+        "penny loafers"
+      ]
     },
     {
       "id": "o003",
       "name": "Winter Class",
       "lane": "ivy",
-      "pieces": [],
+      "pieces": [
+        "c098"
+      ],
       "formula": "Striped OCBD + merino crew + cords + bluchers",
-      "notes": ""
+      "notes": "",
+      "missing": [
+        "merino crew",
+        "corduroy trousers",
+        "bluchers"
+      ]
     },
     {
       "id": "o004",
       "name": "Recruiting / Formals",
       "lane": "ivy",
-      "pieces": [],
+      "pieces": [
+        "c097",
+        "c095",
+        "c100",
+        "c096",
+        "c090"
+      ],
       "formula": "White OCBD + knit tie + navy blazer + grey trousers + loafers",
-      "notes": "Anywhere underdressing has a cost."
+      "notes": "Anywhere underdressing has a cost.",
+      "missing": [
+        "white OCBD",
+        "penny loafers"
+      ]
     },
     {
       "id": "o005",
       "name": "Weekend Trad",
       "lane": "ivy",
-      "pieces": [],
+      "pieces": [
+        "c014",
+        "c003"
+      ],
       "formula": "Cream Shetland over plain white tee + khaki chinos + loafers",
-      "notes": ""
+      "notes": "",
+      "missing": [
+        "cream Shetland",
+        "penny loafers"
+      ]
     },
     {
       "id": "o006",
       "name": "Rugged Default",
       "lane": "rugged",
-      "pieces": [],
+      "pieces": [
+        "c029",
+        "c019",
+        "c089"
+      ],
       "formula": "Heavy tee or henley + straight-leg jeans + service boots + belt",
-      "notes": "Max 2-3 statement-rugged pieces per outfit. The rest stays plain."
+      "notes": "Max 2-3 statement-rugged pieces per outfit. The rest stays plain.",
+      "missing": [
+        "service boots"
+      ]
     },
     {
       "id": "o007",
       "name": "Cold Rugged",
       "lane": "rugged",
-      "pieces": [],
+      "pieces": [
+        "c052",
+        "c030",
+        "c068"
+      ],
       "formula": "Waffle thermal + flannel + jeans + boots + watch cap",
-      "notes": "Watch the lumberjack cosplay line: flannel + beanie + boots + raw denim + work jacket all at once is the failure mode."
+      "notes": "Watch the lumberjack cosplay line: flannel + beanie + boots + raw denim + work jacket all at once is the failure mode.",
+      "missing": [
+        "flannel shirt",
+        "service boots"
+      ]
+    },
+    {
+      "id": "o008",
+      "name": "Recruiting, As Owned",
+      "lane": "ivy",
+      "pieces": [
+        "c097",
+        "c095",
+        "c100",
+        "c096",
+        "c090"
+      ],
+      "missing": [],
+      "formula": "Dress shirt + repp tie + navy blazer + charcoal wool trousers",
+      "notes": "Complete from the inventory finds, pending the blazer and trouser fit-checks. Footwear not yet inventoried; loafers remain the real gap."
+    },
+    {
+      "id": "o009",
+      "name": "Class, As Owned",
+      "lane": "ivy",
+      "pieces": [
+        "c098",
+        "c078",
+        "c101",
+        "c089"
+      ],
+      "missing": [],
+      "formula": "Stripe button-down + navy quarter-zip + navy chinos",
+      "notes": "Wearable today. The quarter-zip is the stopgap merino layer."
+    },
+    {
+      "id": "o010",
+      "name": "Summer Williamsburg",
+      "lane": "ivy",
+      "pieces": [
+        "c087",
+        "c003",
+        "c089"
+      ],
+      "missing": [],
+      "formula": "Blue linen shirt + khaki chinos + brown belt",
+      "notes": "Wearable today. Untucked linen is fine in actual heat."
+    },
+    {
+      "id": "o011",
+      "name": "Polo and Chinos",
+      "lane": "ivy",
+      "pieces": [
+        "c022",
+        "c102",
+        "c089"
+      ],
+      "missing": [],
+      "formula": "Green RL polo, tucked + stone chinos",
+      "notes": "Wearable today. Tuck it; one small logo is the ceiling."
+    },
+    {
+      "id": "o012",
+      "name": "Rugged Starter",
+      "lane": "rugged",
+      "pieces": [
+        "c107",
+        "c019",
+        "c089",
+        "c068"
+      ],
+      "missing": [
+        "service boots"
+      ],
+      "formula": "Navy heavy tee + straight jeans + brown belt + beanie",
+      "notes": "One purchase from real. Boots finish it."
+    },
+    {
+      "id": "o013",
+      "name": "Full Western Americana",
+      "lane": "rugged",
+      "pieces": [],
+      "missing": [
+        "western snap shirt",
+        "raw denim",
+        "service boots",
+        "leather belt upgrade"
+      ],
+      "formula": "Snap shirt + raw selvedge + service boots",
+      "notes": "The destination outfit for the 1930s-40s lane. Nothing owned yet; build it piece by piece, never all at once."
     }
   ],
   "lookbook": [
@@ -3706,6 +3907,36 @@ window.ALABASTER = {
       ],
       "url": "https://jakewoolf.substack.com",
       "note": "Free tier only. Sourcing and review tool, not a direction-setter. His weekly buy lists are poison for a haul-buying failure mode."
+    }
+  ],
+  "guide": [
+    {
+      "title": "The one-sentence version",
+      "body": "Muted colors, varied texture, fitted shoulders, room everywhere else, one faded piece at a time, no logos, and never mix the two lanes in one outfit."
+    },
+    {
+      "title": "Color: what goes together",
+      "body": "Ivy palette: navy, mid-grey, charcoal, cream, oxford blue, white, with brown leather as the accent and forest or burgundy as occasional depth. Rugged palette: indigo, duck brown, olive, ecru, rust, charcoal, faded black. The rule that does the work: vary VALUE (light against dark), not hue. Blue OCBD under navy Shetland over grey trousers works because each layer is a different darkness of a quiet color. Cream against navy, olive against ecru, indigo against duck brown: all value contrast."
+    },
+    {
+      "title": "Color: what fails",
+      "body": "Same color, same value, stacked: navy knit on navy chinos on navy coat turns into a uniform with no edges. Loud hue anywhere: if it would photograph first in a group picture, it is wrong (the bright Capilenes and faded red tee are utility/sleep for this reason). Black with brown: pick one leather family per outfit; both lanes here run brown. Black clothing generally belongs to the gym tier in this system; charcoal and navy do the same job with more depth."
+    },
+    {
+      "title": "Texture is the engine",
+      "body": "A monochrome outfit survives if the textures differ: oxford cloth against brushed Shetland against wool flannel against grain leather. Smooth-on-smooth (tech polo + tech quarter-zip) reads like golf. Matte beats shine everywhere; synthetic sheen is the tell that kills Ivy pieces. In the rugged lane the same rule is wash: keep the chambray clearly lighter than the jeans, never match denim washes."
+    },
+    {
+      "title": "Fit, condensed",
+      "body": "Shoulders and lats fitted, always; strain never. Waist sits at the natural waist without the belt doing the work. One slight break or none. Higher rise lengthens the leg line and balances a lifter torso; low rise turns a V-shape into a rectangle. Chunky knits sized to sit on the frame read as build; baggy bottoms erase it."
+    },
+    {
+      "title": "The discipline rules",
+      "body": "Maximum one faded or worn piece per outfit; everything else crisp. Maximum two or three statement-rugged pieces at once; the rest stays plain (the full lumberjack stack is costume). No logos bigger than a pony, and even that is the ceiling. No accessory creep: no signet rings or pocket squares at 19. The two wardrobes share socks, underwear, and the rain shell, nothing else."
+    },
+    {
+      "title": "The cultural message",
+      "body": "Clothes are quotations. An OCBD with a collar roll quotes the mid-century American campus; a repp stripe quotes the Anglo-American club tradition; raw denim with boots quotes pre-war labor. Outfits land when every piece quotes from the same library, which is exactly why the two lanes stay separate: a Shetland over a western shirt garbles both sentences. Pick the message, then let every piece say it quietly. Noticed on second look, not first."
     }
   ]
 };

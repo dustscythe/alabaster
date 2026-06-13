@@ -153,6 +153,15 @@
     font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 10px 24px; border-radius: 999px; z-index: 90;
     opacity: 0; pointer-events: none; transition: opacity .3s; }
   .toast.show { opacity: 1; }
+  .avail { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; display: inline-block; margin-right: 2px; }
+  .avail.g { background: #6f8f6a; } .avail.y { background: #c9a542; } .avail.r { background: #a05050; }
+  .missing { font-size: 10px; color: #8a5050; line-height: 1.5; letter-spacing: .04em; }
+  .tag.keystone { border-color: var(--bronze); color: var(--bronze); font-weight: 500; }
+  .culture { font-family: var(--serif); font-style: italic; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft);
+    border-left: 2px solid var(--hairline); padding-left: 14px; margin-top: 12px; }
+  .guide-card { background: var(--card); border: 1px solid var(--hairline); padding: 26px 30px; margin-bottom: 14px; max-width: 760px; margin-left: auto; margin-right: auto; }
+  .guide-card h3 { font-family: var(--serif); font-size: 21px; font-weight: 600; margin-bottom: 10px; }
+  .guide-card p { font-size: 13px; line-height: 1.75; color: var(--ink-soft); }
   .dropzone { border: 1px dashed var(--bronze-soft); background: var(--card); padding: 44px 20px; text-align: center;
     font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--ink-soft); cursor: pointer;
     margin-top: 10px; transition: border-color .2s, background .2s; line-height: 2; }
@@ -178,6 +187,7 @@
     <button class="tab" data-view="outfits">Outfits</button>
     <button class="tab" data-view="lookbook">Lookbook</button>
     <button class="tab" data-view="inbox">Inbox</button>
+    <button class="tab" data-view="guide">Guide</button>
   </nav>
   <div class="toolbar">
     <button class="btn primary" id="saveBtn">Save<span class="dot" id="saveDot" style="display:none"></span></button>
@@ -453,7 +463,7 @@
   }
 
   function buildControls() {
-    if (view === 'inbox') { $('controls').innerHTML = ''; return; }
+    if (view === 'inbox' || view === 'guide') { $('controls').innerHTML = ''; return; }
     const list = items();
     let html = '<button class="chip ' + (laneFilter === 'all' ? 'on' : '') + '" data-lane="all">All</button>';
     lanesIn(list).forEach(l => {
@@ -510,6 +520,8 @@
     let tags = [];
     if (view === 'wishlist' && item.priority != null && !opts.noPriority)
       tags.push('<span class="tag priority">No. ' + Math.floor(item.priority) + '</span>');
+    if (view === 'wishlist' && item.keystone)
+      tags.push('<span class="tag keystone">&#9733; keystone</span>');
     (item.colors || []).forEach(c => tags.push(tagChip(item, 'colors', c, opts.editable)));
     (item.aesthetic || []).forEach(a => tags.push(tagChip(item, 'aesthetic', a, opts.editable)));
     if (!opts.compact) (item.seasons || []).forEach(s => tags.push(tagChip(item, 'seasons', s, opts.editable)));
@@ -527,13 +539,18 @@
       '<span class="tier-price">' + esc(t.price) + '</span></div>').join('') + '</div>';
   }
 
+  function availClass(o) {
+    const owned = (o.pieces || []).length, miss = (o.missing || []).length;
+    return owned && !miss ? 'g' : owned ? 'y' : 'r';
+  }
   function cardHtml(item) {
     if (view === 'outfits') {
       const pieces = (item.pieces || []).map(pid => DB.closet.find(c => c.id === pid)).filter(Boolean);
       return '<article class="card" data-id="' + item.id + '"><div class="card-body">' +
-        '<div class="card-top"><h3 class="card-name">' + esc(item.name) + '</h3>' +
+        '<div class="card-top"><h3 class="card-name"><span class="avail ' + availClass(item) + '"></span> ' + esc(item.name) + '</h3>' +
         '<span class="lane-badge lane-' + esc(item.lane) + '">' + esc(item.lane) + '</span></div>' +
         (item.formula ? '<p class="formula">' + esc(item.formula) + '</p>' : '') +
+        ((item.missing || []).length ? '<div class="missing">Missing: ' + item.missing.map(esc).join(', ') + '</div>' : '') +
         (pieces.length ? '<div class="pieces-list">' + pieces.map(p =>
           '<div class="piece-row"><span class="sw" style="background:' + (COLOR_MAP[(p.colors || [])[0]] || '#cfcabd') + '"></span>' +
           esc(p.name) + '</div>').join('') + '</div>' : '') +
@@ -573,6 +590,13 @@
   }
   function renderBody() {
     if (view === 'inbox') { renderInbox(); return; }
+    if (view === 'guide') {
+      $('count').textContent = '';
+      $('main').innerHTML = (DB.guide || []).map(g =>
+        '<div class="guide-card"><h3>' + esc(g.title) + '</h3><p>' + esc(g.body) + '</p></div>').join('') ||
+        '<div class="grid"><div class="empty">No guide yet.</div></div>';
+      return;
+    }
     const list = sortedList();
     const main = $('main');
     if (!list.length) {
@@ -678,7 +702,8 @@
     if (view === 'outfits') {
       const pieces = (item.pieces || []).map(pid => DB.closet.find(c => c.id === pid)).filter(Boolean);
       html += '<input class="m-title" id="mname" value="' + esc(item.name) + '">' +
-        '<div class="m-sub">outfit</div><div class="m-grid">' +
+        '<div class="m-sub"><span class="avail ' + availClass(item) + '"></span> outfit' +
+        ((item.missing || []).length ? ' &middot; missing: ' + item.missing.map(esc).join(', ') : ' &middot; complete') + '</div><div class="m-grid">' +
         field('Lane', selectHtml('mlane', LANES, item.lane)) +
         field('Formula', '<input class="m-input" id="mformula" value="' + esc(item.formula || '') + '">') + '</div>' +
         '<div class="m-section"><span class="m-label">Pieces</span><div class="pieces-list" style="border:none;padding-top:8px">' +
@@ -727,7 +752,8 @@
       '</div>' +
       '<div class="m-section"><span class="m-label">Tags: colors, aesthetics, seasons (hover to remove, + to add)</span>' +
       '<div style="margin-top:8px">' + tagsHtml(item, { editable: true, noPriority: true }) + '</div></div>' +
-      '<div class="m-field"><span class="m-label">Notes</span><textarea class="m-area" id="mnotes">' + esc(item[noteField] || '') + '</textarea></div>';
+      '<div class="m-field"><span class="m-label">Notes</span><textarea class="m-area" id="mnotes">' + esc(item[noteField] || '') + '</textarea></div>' +
+      (item.culture ? '<p class="culture">' + esc(item.culture) + '</p>' : '');
 
     if (isCloset && !isDraft) {
       html += '<div class="wear-row"><button class="btn" id="mwear">Wore it</button>' +
@@ -821,6 +847,7 @@
   }
 
   function addNew() {
+    if (view === 'guide') { toast('Ask Claude to edit the guide'); return; }
     if (view === 'inbox') { $('inboxFile').click(); return; }
     if (view === 'closet') {
       const it = { id: uid('c'), name: 'New piece', lane: 'ivy', type: 't-shirt', colors: [], pattern: '', formality: '',
