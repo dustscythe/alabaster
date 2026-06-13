@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-13T01:10:49.079Z",
+  "rev": "2026-06-13T15:34:12.418Z",
   "closet": [
     {
       "id": "c001",
@@ -3418,6 +3418,134 @@ window.ALABASTER = {
       ],
       "image": "photos/outline-shirt.svg",
       "culture": "The rugby is built to be grabbed and to survive it: collegiate violence rendered in heavy cotton. It bridges Ivy and rugged because both claim it honestly."
+    },
+    {
+      "id": "w124",
+      "priority": 6.1,
+      "lane": "ivy",
+      "slot": "Brown Leather Dress Belt",
+      "type": "accessory",
+      "colors": [
+        "brown"
+      ],
+      "aesthetic": [
+        "ivy",
+        "trad"
+      ],
+      "formality": "smart casual to formal",
+      "seasons": [
+        "all"
+      ],
+      "notes": "The real accessory gap. The guide names brown leather as the ivy accent and says both lanes run brown, yet the only ivy belt owned is black. A slim brown dress belt matches future penny loafers (one leather family per outfit) and quietly upgrades every trad fit. Thrift staple: leather belts flood secondhand racks. Buy by waist, dress weight, simple buckle.",
+      "status": "wishlist",
+      "tiers": [
+        {
+          "tier": "budget",
+          "brand": "Thrift / vintage full-grain",
+          "price": "$5-15",
+          "url": "",
+          "note": "easiest thrift win in the whole list"
+        }
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "A plain brown dress belt is the trad default; it should read as an afterthought, not an event."
+    },
+    {
+      "id": "w125",
+      "priority": 9.1,
+      "lane": "ivy",
+      "slot": "Navy Surcingle / Grosgrain Belt",
+      "type": "accessory",
+      "colors": [
+        "navy"
+      ],
+      "aesthetic": [
+        "ivy",
+        "trad"
+      ],
+      "formality": "casual to smart casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "notes": "Warm-weather ivy basic for chinos and shorts. Keep it solid navy, not a loud regimental stripe: the guide's photograph-first test kills anything that shouts. Cheap and common secondhand.",
+      "status": "wishlist",
+      "tiers": [
+        {
+          "tier": "budget",
+          "brand": "Thrift / vintage",
+          "price": "$5-12",
+          "url": "",
+          "note": "solid navy only"
+        }
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "The cotton web belt is summer-campus uniform: it signals you dressed without trying, which is the whole point."
+    },
+    {
+      "id": "w126",
+      "priority": 5.05,
+      "lane": "rugged",
+      "slot": "Cotton Bandana",
+      "type": "accessory",
+      "colors": [
+        "indigo",
+        "ecru"
+      ],
+      "aesthetic": [
+        "heritage",
+        "workwear"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "all"
+      ],
+      "notes": "The one rugged statement that isn't costume: neck, back pocket, or wrist. Indigo or ecru, plain or faded paisley. Counts as a statement piece under the max-two-rugged rule, so keep the rest plain. Pennies at any thrift store.",
+      "status": "wishlist",
+      "tiers": [
+        {
+          "tier": "budget",
+          "brand": "Thrift / surplus",
+          "price": "$2-8",
+          "url": "",
+          "note": "indigo or ecru"
+        }
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "Selvedge-edge bandanas were workwear before they were fashion; faded indigo is the honest version."
+    },
+    {
+      "id": "w127",
+      "priority": 5.06,
+      "lane": "rugged",
+      "slot": "Field Watch (canvas/leather strap)",
+      "type": "accessory",
+      "colors": [
+        "olive",
+        "brown",
+        "black"
+      ],
+      "aesthetic": [
+        "heritage",
+        "utility"
+      ],
+      "formality": "casual to smart casual",
+      "seasons": [
+        "all"
+      ],
+      "notes": "The most justifiable accessory in the system: functional, not jewelry, so it clears the no-creep rule. Simple legible dial, canvas or brown leather strap. Anchored rugged but crosses into ivy on a leather strap. A real both-lanes basic.",
+      "status": "wishlist",
+      "tiers": [
+        {
+          "tier": "budget",
+          "brand": "Thrift / vintage Timex / Seiko 5",
+          "price": "$15-60",
+          "url": "",
+          "note": "field dial, no chrome bezel"
+        }
+      ],
+      "image": "photos/outline-accessory.svg",
+      "culture": "The field watch is military-issue heritage: built to be read in a glance and ignored otherwise."
     }
   ],
   "outfits": [
@@ -3614,6 +3742,83 @@ window.ALABASTER = {
       ],
       "formula": "Snap shirt + raw selvedge + service boots",
       "notes": "The destination outfit for the 1930s-40s lane. Nothing owned yet; build it piece by piece, never all at once."
+    },
+    {
+      "id": "o014",
+      "name": "Olive Field Tee",
+      "lane": "rugged",
+      "pieces": [
+        "c081",
+        "c019",
+        "c089"
+      ],
+      "formula": "Olive long-sleeve tee, sleeves pushed + straight jeans + brown belt + service boots",
+      "notes": "Shoulder-season default. Olive over indigo is the textbook value contrast from the guide. Almost fully owned; only the boots are missing.",
+      "missing": [
+        "service boots"
+      ]
+    },
+    {
+      "id": "o015",
+      "name": "Rugged Summer",
+      "lane": "rugged",
+      "pieces": [
+        "c107",
+        "c059",
+        "c089"
+      ],
+      "formula": "Navy heavy tee + utility cargo shorts + brown belt + low boots or plain sneakers",
+      "notes": "The only warm-weather rugged look in the rotation; every other rugged outfit was cool-weather. One utility piece (the cargo shorts), everything else plain. Wearable today with what you own.",
+      "missing": []
+    },
+    {
+      "id": "o016",
+      "name": "Chore Coat Standard",
+      "lane": "rugged",
+      "pieces": [
+        "c029",
+        "c019",
+        "c089"
+      ],
+      "formula": "White heavy tee + chore coat + straight jeans + brown belt + service boots",
+      "notes": "The chore coat is the rugged lane's blazer: it dresses the uniform up without costume. Ecru or duck-brown coat over white tee over indigo is a clean light-to-dark value ladder.",
+      "missing": [
+        "chore coat",
+        "service boots"
+      ]
+    },
+    {
+      "id": "o017",
+      "name": "Chambray Workday",
+      "lane": "rugged",
+      "pieces": [
+        "c029",
+        "c019",
+        "c089"
+      ],
+      "formula": "Chambray work shirt over white tee + indigo straight jeans + brown belt + service boots",
+      "notes": "Follows the wash rule: chambray stays clearly lighter than the denim, never matching washes. The white tee underneath keeps the collar open without going bare-chested.",
+      "missing": [
+        "chambray work shirt",
+        "service boots"
+      ]
+    },
+    {
+      "id": "o018",
+      "name": "Wet-Weather Rugged",
+      "lane": "rugged",
+      "pieces": [
+        "c081",
+        "c004",
+        "c019",
+        "c068",
+        "c089"
+      ],
+      "formula": "Olive long-sleeve + grey rain shell + straight jeans + brown belt + navy beanie + service boots",
+      "notes": "The rugged answer to a wet St Andrews day. The grey rain shell is the one piece shared with the ivy lane, doing honest work here. Boots are the only gap.",
+      "missing": [
+        "service boots"
+      ]
     }
   ],
   "lookbook": [
