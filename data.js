@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-12T19:56:41.115Z",
+  "rev": "2026-06-13T01:05:20.931Z",
   "closet": [
     {
       "id": "c001",
@@ -707,7 +707,7 @@ window.ALABASTER = {
     {
       "id": "c035",
       "name": "Navy Cargo Pants (cotton)",
-      "lane": "rugged",
+      "lane": "gym",
       "type": "trousers",
       "colors": [
         "dark navy"
@@ -1521,7 +1521,7 @@ window.ALABASTER = {
     },
     {
       "id": "c073",
-      "name": "Burgundy Hoodie (Villistown 78)",
+      "name": "Burgundy Hoodie (Willistown 78)",
       "lane": "gym",
       "type": "outerwear",
       "colors": [
