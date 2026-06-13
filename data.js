@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-13T15:34:12.418Z",
+  "rev": "2026-06-13T16:09:50.651Z",
   "closet": [
     {
       "id": "c001",
@@ -114,26 +114,6 @@ window.ALABASTER = {
       "status": "retired",
       "statusNote": "Sentimental keep at most. The matchy branded set cautionary example. Not part of either project.",
       "image": "photos/c006.jpg",
-      "wears": 0,
-      "dateAdded": "2026-06-12"
-    },
-    {
-      "id": "c007",
-      "name": "Baggy Faded Black Jeans",
-      "lane": "retired",
-      "type": "jeans",
-      "colors": [
-        "faded black"
-      ],
-      "pattern": "washed",
-      "formality": "casual",
-      "seasons": [
-        "all"
-      ],
-      "aesthetic": [],
-      "status": "gone",
-      "statusNote": "Diagnosed: too big everywhere, dropped crotch, shapeless leg, patchy fade reading tired not earned. Not worth tailoring. On this build, baggy pants erase the taper.",
-      "image": null,
       "wears": 0,
       "dateAdded": "2026-06-12"
     },
@@ -605,7 +585,7 @@ window.ALABASTER = {
     {
       "id": "c030",
       "name": "Washed Black Straight Jeans",
-      "lane": "rugged",
+      "lane": "retired",
       "type": "jeans",
       "colors": [
         "washed black",
@@ -619,8 +599,8 @@ window.ALABASTER = {
       "aesthetic": [
         "heritage-adjacent"
       ],
-      "status": "probation",
-      "statusNote": "Grey-black straight leg. Even fade, straighter cut than the gone pair. Check rise and leg width against fit rules; if it passes, this is the faded-black rotation pair.",
+      "status": "gone",
+      "statusNote": "Gone. Same physical pair as the former duplicate entry c007 (which had no photos). Logged twice, as 'washed black straight' and 'baggy faded black'; they are one pair. Try-on verdict: dropped/roomy crotch, full thigh, excess length pooling at the hem. The crotch is a rise problem, not a hem-or-taper fix, so not worth tailoring. Replace with a properly fitted straight pair (rugged wishlist priority 3).",
       "image": "photos/c030.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
@@ -660,8 +640,8 @@ window.ALABASTER = {
         "all"
       ],
       "aesthetic": [],
-      "status": "probation",
-      "statusNote": "Wide grey wash with thigh fading. Wide shapeless leg fights the taper; probation pending a try-on against the fit rules. Likely overlap with the other washed-black pair; keep one at most.",
+      "status": "gone",
+      "statusNote": "Wide grey wash with thigh fading. Wide shapeless leg fights the taper; probation pending a try-on against the fit rules. Likely overlap with the other washed-black pair; keep one at most. Try-on confirmed: wide shapeless leg that fights the taper, pooling hem. Goes.",
       "image": "photos/c032.jpg",
       "wears": 0,
       "dateAdded": "2026-06-12"
@@ -3648,7 +3628,7 @@ window.ALABASTER = {
       "lane": "rugged",
       "pieces": [
         "c052",
-        "c030",
+        "c019",
         "c068"
       ],
       "formula": "Waffle thermal + flannel + jeans + boots + watch cap",
