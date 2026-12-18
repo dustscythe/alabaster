@@ -1,0 +1,26 @@
+# Runs scripts/check.py on every push to main (the app's own saves included) and every pull request.
+# A red cross on a commit means that save or edit broke data.js or the page. No secrets are used.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python3 scripts/check.py
