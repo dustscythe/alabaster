@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-06-13T16:09:50.651Z",
+  "rev": "2026-12-24T23:49:40.673Z",
   "closet": [
     {
       "id": "c001",
@@ -2320,6 +2320,133 @@ window.ALABASTER = {
       "wears": 0,
       "dateAdded": "2026-06-12",
       "culture": "Indigo-dyed knits borrow denim ideology, the dye that fades where you live. A polo in indigo is a quiet crossover piece."
+    },
+    {
+      "id": "c111",
+      "name": "Dark Navy Overcoat (BOSS)",
+      "lane": "ivy",
+      "type": "outerwear",
+      "colors": [
+        "dark navy"
+      ],
+      "pattern": "solid",
+      "formality": "formal-leaning",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "trad",
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Single-breasted, point collar, four horn-look buttons, slanted pockets, buttoned tab cuffs. Tagged Relaxed Fit. Brand tag still attached when logged. Colour reads dark navy in the photo, so confirm in daylight that it is not black. Fabric content and size not recorded yet. Goes over grey trousers (c112); avoid stacking it on navy chinos and a navy knit.",
+      "image": "photos/c111.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-24",
+      "culture": "A plain collar and a single row of buttons put this in the balmacaan and car coat family: the quiet, civilian overcoat, next to the military double-breasted one."
+    },
+    {
+      "id": "c112",
+      "name": "Grey Dress Trousers",
+      "lane": "ivy",
+      "type": "trousers",
+      "colors": [
+        "grey"
+      ],
+      "pattern": "solid",
+      "formality": "formal-leaning",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "trad",
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Belt loops, slanted side pockets, buttoned welt back pocket. Fine heathered weave. Brand, size and fabric not recorded yet. Matches the grey wool trouser slot (w105) if the cloth is wool and the rise and thigh room pass.",
+      "image": "photos/c112.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-24",
+      "culture": "Grey trousers were the default leg of the mid-century professional class, and they still go with everything in the Ivy lane."
+    },
+    {
+      "id": "c113",
+      "name": "Red Flecked Cable-Knit Scarf",
+      "lane": "shared",
+      "type": "accessory",
+      "colors": [
+        "brick red"
+      ],
+      "pattern": "cable knit",
+      "formality": "casual",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "heritage",
+        "trad"
+      ],
+      "status": "active",
+      "statusNote": "Chunky knit with cable panels, ribbed ends and Donegal-style coloured flecks. Works as the one accent against navy, grey or olive, so keep the rest of the outfit quiet. Brand and fibre not recorded yet.",
+      "image": "photos/c113.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-24",
+      "culture": "The flecks are the Donegal signature: small knots of contrasting colour spun into the yarn, borrowed from Irish tweed."
+    },
+    {
+      "id": "c114",
+      "name": "Navy Chalk-Stripe Scarf",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "navy",
+        "white"
+      ],
+      "pattern": "chalk stripe",
+      "formality": "formal-leaning",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "trad",
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Brushed woven scarf with thin pale stripes and fringed ends. The dressier of the two scarves. Navy on the navy overcoat (c111) is close in value, so the stripe has to do the separating. Brand and fibre not recorded yet.",
+      "image": "photos/c114.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-24",
+      "culture": "Chalk stripe is the banker's suit cloth. As a scarf it quotes the City without wearing the suit."
+    },
+    {
+      "id": "c115",
+      "name": "Black Leather Gloves",
+      "lane": "ivy",
+      "type": "accessory",
+      "colors": [
+        "black"
+      ],
+      "pattern": "solid",
+      "formality": "formal-leaning",
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "aesthetic": [
+        "trad",
+        "business"
+      ],
+      "status": "active",
+      "statusNote": "Smooth leather, notched cuff, seamed index fingertips that look like touchscreen panels. Black leather, while both lanes run brown, so they sit best with the black dress belt (c090) and least well with brown shoes. Brand, size and lining not recorded yet.",
+      "image": "photos/c115.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-24",
+      "culture": "A plain, unbranded leather glove is the standard partner to a dark overcoat."
     }
   ],
   "wishlist": [
