@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-12-25T06:03:23.728Z",
+  "rev": "2026-12-25T18:04:49.706Z",
   "closet": [
     {
       "id": "c001",
@@ -2449,7 +2449,7 @@ window.ALABASTER = {
     },
     {
       "id": "c114",
-      "name": "Navy Chalk-Stripe Scarf",
+      "name": "Navy Chalk-Stripe Cashmere Scarf (J.Crew)",
       "lane": "ivy",
       "type": "accessory",
       "colors": [
@@ -2467,7 +2467,7 @@ window.ALABASTER = {
         "business"
       ],
       "status": "active",
-      "statusNote": "Brushed woven scarf with thin pale stripes and fringed ends. The dressier of the two scarves. Navy on the navy overcoat (c111) is close in value, so the stripe has to do the separating. Brand and fibre not recorded yet.",
+      "statusNote": "Brushed woven scarf with thin pale stripes and fringed ends. The dressier of the two scarves. Navy on the navy overcoat (c111) is close in value, so the stripe has to do the separating. J.Crew, 100% cashmere, one size, made in China. CARE (from the tag): dry clean only. Do not wash, bleach, tumble dry or iron.",
       "image": "photos/c114.jpg",
       "wears": 0,
       "dateAdded": "2026-12-24",
