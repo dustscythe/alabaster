@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-12-24T23:49:40.673Z",
+  "rev": "2026-12-25T00:08:46.932Z",
   "closet": [
     {
       "id": "c001",
@@ -2322,6 +2322,56 @@ window.ALABASTER = {
       "culture": "Indigo-dyed knits borrow denim ideology, the dye that fades where you live. A polo in indigo is a quiet crossover piece."
     },
     {
+      "id": "c109",
+      "name": "Barbour Waxed Jacket",
+      "lane": "shared",
+      "type": "outerwear",
+      "colors": [],
+      "pattern": "solid",
+      "formality": "smart casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "heritage",
+        "bridge"
+      ],
+      "status": "active",
+      "statusNote": "Bought Sept 2026; fills the old w111 outerwear slot. Model and colour not recorded yet, so add them with a photo. Dec 2026 trends report: keep it, and wear it as rugged and rain gear rather than as an Ivy piece. Waxed cotton barely breathes, so wear it over light layers, not a heavy knit, on a brisk walk.",
+      "image": null,
+      "wears": 0,
+      "dateAdded": "2026-12-10",
+      "culture": "The waxed Barbour is what the British countryside actually wears to walk dogs in the rain; at St Andrews it is native dress, not costume."
+    },
+    {
+      "id": "c110",
+      "name": "Dark Brown Scotch Grain Longwings",
+      "lane": "ivy",
+      "type": "shoes",
+      "colors": [
+        "dark brown"
+      ],
+      "pattern": "pebble grain",
+      "formality": "smart casual",
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "aesthetic": [
+        "ivy",
+        "trad"
+      ],
+      "status": "active",
+      "statusNote": "Bought autumn 2026, the first Ivy-lane shoe. Still breaking in as of late Nov: the left shoe's crease presses near the big toe, so use cedar shoe trees, a tongue pad on the left and shorter wears until it softens. Trends report call: keep, wear hard. A heavy shoe balances a straight leg and a long coat, and it works under the navy overcoat (c111).",
+      "image": null,
+      "wears": 0,
+      "dateAdded": "2026-12-10",
+      "culture": "The longwing is the American full brogue: the wingtip seam runs all the way round the shoe to the heel. Brogueing began as drainage holes in Irish and Scottish country shoes, which is why scotch grain and longwings still read as country-to-campus rather than boardroom."
+    },
+    {
       "id": "c111",
       "name": "Dark Navy Overcoat (BOSS)",
       "lane": "ivy",
@@ -2340,7 +2390,7 @@ window.ALABASTER = {
         "business"
       ],
       "status": "active",
-      "statusNote": "Single-breasted, point collar, four horn-look buttons, slanted pockets, buttoned tab cuffs. Tagged Relaxed Fit. Brand tag still attached when logged. Colour reads dark navy in the photo, so confirm in daylight that it is not black. Fabric content and size not recorded yet. Goes over grey trousers (c112); avoid stacking it on navy chinos and a navy knit.",
+      "statusNote": "Single-breasted, point collar, four horn-look buttons, slanted pockets, buttoned tab cuffs. Tagged Relaxed Fit. Brand tag still attached when logged. Colour reads dark navy in the photo, so confirm in daylight that it is not black. Fabric content and size not recorded yet. Goes over grey trousers (c112); avoid stacking it on navy chinos and a navy knit. Fills the long overcoat slot (w129).",
       "image": "photos/c111.jpg",
       "wears": 0,
       "dateAdded": "2026-12-24",
@@ -2912,55 +2962,6 @@ window.ALABASTER = {
       ],
       "image": "photos/outline-accessory.svg",
       "culture": "Repp stripes are lifted from British regimental and club ties; American makers reversed the stripe direction, half tribute, half theft. Wearing one signals membership in that whole Anglo-American conversation."
-    },
-    {
-      "id": "w111",
-      "priority": 13,
-      "lane": "ivy",
-      "slot": "Outerwear: Waxed Jacket or Balmacaan",
-      "type": "outerwear",
-      "colors": [
-        "olive",
-        "navy"
-      ],
-      "aesthetic": [
-        "ivy",
-        "trad",
-        "bridge"
-      ],
-      "formality": "smart casual",
-      "seasons": [
-        "fall",
-        "winter",
-        "spring"
-      ],
-      "notes": "OPEN DECISION: waxed Barbour-type is the St Andrews-native answer and the one acceptable bridge piece between lanes. For total purity, balmacaan raincoat or navy wool overcoat instead and the Barbour belongs to neither.",
-      "status": "wishlist",
-      "tiers": [
-        {
-          "tier": "budget",
-          "brand": "eBay vintage Barbour",
-          "price": "$100-200",
-          "url": "https://www.ebay.com",
-          "note": "est."
-        },
-        {
-          "tier": "mid",
-          "brand": "Barbour",
-          "price": "$415-425",
-          "url": "https://www.barbour.com/us/classic-bedale%C2%AE-waxed-jacket-MWX0010OL7148.html",
-          "note": "live price"
-        },
-        {
-          "tier": "buy-once",
-          "brand": "Drake's / Mackintosh",
-          "price": "~$800+",
-          "url": "https://us.drakes.com",
-          "note": "est., the purity option"
-        }
-      ],
-      "image": "photos/outline-outerwear.svg",
-      "culture": "The waxed Barbour is what the British countryside actually wears to walk dogs in the rain; at St Andrews it is native dress, not costume."
     },
     {
       "id": "w201",
