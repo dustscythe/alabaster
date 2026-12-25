@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-12-25T00:08:46.932Z",
+  "rev": "2026-12-25T06:03:23.728Z",
   "closet": [
     {
       "id": "c001",
@@ -2497,6 +2497,31 @@ window.ALABASTER = {
       "wears": 0,
       "dateAdded": "2026-12-24",
       "culture": "A plain, unbranded leather glove is the standard partner to a dark overcoat."
+    },
+    {
+      "id": "c116",
+      "name": "Black Bit Loafers (Nordstrom)",
+      "lane": "ivy",
+      "type": "shoes",
+      "colors": [
+        "black"
+      ],
+      "pattern": "pebble grain",
+      "formality": "smart casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "aesthetic": [
+        "trad-adjacent"
+      ],
+      "status": "active",
+      "statusNote": "Soft black pebbled leather, driving-moccasin shape with a stitched apron toe, leather-wrapped bit and dark metal rings. Dressy-casual rather than formal: good with grey trousers and an open collar, a little light for a tie and a heavy overcoat. Pairs with the black dress belt (c090) and black gloves (c115). Keep off wet or icy ground. Does not fill the penny loafer slot (w104). Size and sole type not recorded yet.",
+      "image": "photos/c116.jpg",
+      "wears": 0,
+      "dateAdded": "2026-12-25",
+      "culture": "The metal bit comes from horse tack: Gucci put a horsebit on a loafer in 1953, and it has read as polished leisure ever since."
     }
   ],
   "wishlist": [
