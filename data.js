@@ -1,7 +1,7 @@
 // ALABASTER wardrobe database
 // Edited in-app and by Claude. Keep this file next to index.html.
 window.ALABASTER = {
-  "rev": "2026-12-25T18:04:49.706Z",
+  "rev": "2026-12-29T19:15:03.312Z",
   "closet": [
     {
       "id": "c001",
@@ -2441,7 +2441,7 @@ window.ALABASTER = {
         "trad"
       ],
       "status": "active",
-      "statusNote": "Chunky knit with cable panels, ribbed ends and Donegal-style coloured flecks. Works as the one accent against navy, grey or olive, so keep the rest of the outfit quiet. Brand and fibre not recorded yet.",
+      "statusNote": "Chunky knit with cable panels, ribbed ends and Donegal-style coloured flecks. Works as the one accent against navy, grey or olive, so keep the rest of the outfit quiet. Banana Republic, 75% wool, 25% alpaca, one size, made in Vietnam. CARE (from the tag): hand wash cold only, dry flat, or dry clean. Cool iron. Do not tumble dry. Non-chlorine bleach only, when needed.",
       "image": "photos/c113.jpg",
       "wears": 0,
       "dateAdded": "2026-12-24",
